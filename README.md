@@ -27,7 +27,7 @@ Projeto desenvolvido para a avaliação **AV3**, com o objetivo de investigar os
 * **Data de acesso:** 26 de outubro de 2026
 * **Arquivo utilizado:** `datatran2024.csv` (formato CSV, tamanho aproximado de **16,5 MB**, codificação `latin1`, separador `;`)
 * **Dimensões originais:** `73.202` registros e `30` variáveis
-* **Volume efetivamente processado (após limpeza):** `73.202` registros e `32` variáveis (incluindo as variáveis derivadas `grave_ou_fatal ` e 'hora')
+* **Volume efetivamente processado (após limpeza):** `73.202` registros e `32` variáveis (incluindo as variáveis derivadas `grave_ou_fatal` e `hora`)
 
 ---
 
