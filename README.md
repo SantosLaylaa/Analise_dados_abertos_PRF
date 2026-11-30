@@ -23,9 +23,11 @@ Projeto desenvolvido para a avaliação **AV3**, com o objetivo de investigar os
 
 * **Instituição:** Polícia Rodoviária Federal (PRF) – Ministério da Justiça e Segurança Pública
 * **Base de dados:** Dados Abertos da PRF – Acidentes de Trânsito (Agrupados por ocorrência – Datatran 2024)
-* **Link específico do dataset original:** https://www.gov.br/prf/pt-br/acesso-a-informacao/dados-abertos/dados-abertos-da-prf *(Observação: na página, acessar a seção de Acidentes > Agrupados por pessoa - Todas as causas e tipos de acidentes > Ano 2024)*
+* **Link específico do dataset original:** https://www.gov.br/prf/pt-br/acesso-a-informacao/dados-abertos/dados-abertos-da-prf *(Observação: na página, acessar a seção de Acidentes > Agrupados por ocorrência > Ano 2024)*
 * **Data de acesso:** 26 de outubro de 2026
-* **Arquivo utilizado:** `datatran2024.csv` (codificação `latin1`, separador `;`)
+* **Arquivo utilizado:** `datatran2024.csv` (formato CSV, tamanho aproximado de **16,5 MB**, codificação `latin1`, separador `;`)
+* **Dimensões originais:** `73.202` registros e `30` variáveis
+* **Volume efetivamente processado (após limpeza):** `73.202` registros e `32` variáveis (incluindo as variáveis derivadas `grave_ou_fatal ` e 'hora')
 
 ---
 
